@@ -399,7 +399,7 @@ jobs:
             fi
             if [ -f reports/trending_new_terms.md ]; then
               echo "- 争点語に未登録のトレンド語: $(grep -c '^| ' reports/trending_new_terms.md || true)件"
-              echo "  （足すなら **全期間のDBの作り直しが要る**。topic_id がずれるため）"
+              echo "  （足すなら admin.py の「争点語」タブ。**足すだけなら build_topics.py だけ**で、DBの作り直しは要らない）"
             fi
             if [ -f reports/frequent_words.md ]; then
               echo "- 頻出語の一覧: $(grep -c '^| ' reports/frequent_words.md || true)語"
